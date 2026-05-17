@@ -1,0 +1,4 @@
+# 烂梗复制器 - 依赖
+# 运行时零第三方依赖，全部使用 Python 标准库。
+# PyInstaller 仅在构建时需要。
+pyinstaller>=6.0
